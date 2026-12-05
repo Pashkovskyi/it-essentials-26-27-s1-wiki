@@ -1,11 +1,12 @@
 # Locaties
 
 De plaatsen waar dit universum zich afspeelt.
+
 1. Emerald Grove
 2. Underdark
 3. Moonrise Towers
 4. Baldur's Gate
-Vervang de voorbeelden hieronder door **minstens drie** locaties uit je eigen universum, elk met een korte beschrijving van twee tot vier zinnen.
+   Vervang de voorbeelden hieronder door **minstens drie** locaties uit je eigen universum, elk met een korte beschrijving van twee tot vier zinnen.
 
 ## Emerald Grove -- act 1
 
